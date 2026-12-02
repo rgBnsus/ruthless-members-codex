@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RUTHLESS ACADEMY CODEX — 20-Lesson Member Guide</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #0f1117; color: #f1f5f9; margin: 0; padding: 20px; }
+  .header { text-align: center; border-bottom: 2px solid #d4af37; padding-bottom: 16px; margin-bottom: 20px; }
+  .header h1 { color: #d4af37; margin: 0; font-size: 24px; letter-spacing: 1px; }
+  .header p { color: #94a3b8; margin: 6px 0 0; font-size: 14px; }
+  .search-box { max-width: 800px; margin: 0 auto 20px; }
+  input { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #d4af37; background: #1e293b; color: #fff; font-size: 15px; box-sizing: border-box; }
+  .container { max-width: 800px; margin: 0 auto; }
+  .card { background: #1e293b; border: 1px solid #334155; border-left: 4px solid #d4af37; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+  .card h3 { color: #fbbf24; margin-top: 0; font-size: 17px; }
+  pre { white-space: pre-wrap; font-family: Arial, sans-serif; background: #0f172a; padding: 12px; border-radius: 6px; line-height: 1.5; color: #e2e8f0; font-size: 14px; }
+  .copy-btn { background: #d4af37; color: #0f1117; border: none; padding: 8px 16px; font-weight: bold; border-radius: 6px; cursor: pointer; }
+  .copy-btn:hover { background: #fbbf24; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>📚 RUTHLESS ACADEMY CODEX (20 LESSONS) 📚</h1>
+  <p>Maintained by ʀɢBnsusメʀᴛs | The Ruthless Royal Guardian</p>
+</div>
+
+<div class="search-box">
+  <input type="text" id="search" placeholder="Search lessons (e.g., Civilization, VIP, Gear, Canyon, KvK)..." onkeyup="filterCards()">
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h3>📚 Members Academy Codex Index (20 Lessons by Section)</h3>
+    <pre id="m-index">Subject: THE RUTHLESS ACADEMY CODEX: Complete 20-Lesson Curriculum by Section 📚👑
+
+Ruthless Guardians,
+
+Welcome to the official Ruthless Academy Codex — 20 essential guides, event playbooks, and battle tactics organized by section to help every Guardian grow faster and dominate KvK! 📚🔥
+
+SECTION 1 — ACCOUNT & COMMANDER FOUNDATIONS:
+Lesson 1 — Best Civilization for Every Troop Type
+Lesson 8 — VIP 10 / 12 / 14 Gem Spending Priority (More Than Gems)
+Lesson 10 — Equipment Crafting Priority (Infantry, Cavalry & Archers)
+Lesson 12 — Commander Pairing & Gold Head Investment Rules
+Lesson 15 — Daily F2P/Low-Spender Growth Routine
+Lesson 19 — Commander Talent Tree Rules & Smart Builds
+
+SECTION 2 — EVENTS & RESOURCE EFFICIENCY:
+Lesson 3 — Barbarian AoE Chaining (0 Extra AP)
+Lesson 6 — Double-Dipping Speedups (Helps + Title + Rune)
+Lesson 7 — 2-Hour Batch Healing Trick
+Lesson 11 — Pre-KvK Preparation (Eve of the Crusade Strategy)
+Lesson 17 — Dark Fortress Raid Strategy (10x Rewards & Counter Troops)
+Lesson 18 — Ark of Osiris (AoO) Victory Strategy & Team Roles
+
+SECTION 3 — PVP & CANYON COMBAT:
+Lesson 2 — City-Hopping & Territory Edge Trick
+Lesson 4 — Open-Field Murderball & Focus-Fire Rule
+Lesson 5 — Safe Rally Swarming (Under 50% HP)
+Lesson 20 — Sunset & Lost Canyon Formations (Setup by Role)
+
+SECTION 4 — TERRITORY & ALLIANCE DISCIPLINE:
+Lesson 9 — Rally & Garrison Troop Rules (Never Send Mixed Troops)
+Lesson 13 — War Discipline & Siege Gathering Rules (T1 + T4 Rule)
+Lesson 14 — Smart Flag & Fortress Building Rules
+Lesson 16 — Understanding Alliance Movement & Map Control
+
+DM me directly with any lesson number or any question you have in the game, and I will send the full guide straight to you! 💪🛡️
+
+For Glory & Kingdom, ⚔️🔥
+ʀɢBnsusメʀᴛs | The Ruthless Royal Guardian 👑</pre>
+    <button class="copy-btn" onclick="copyText('m-index', this)">Copy Mail</button>
+  </div>
+
+  <div class="card">
+    <h3>Lesson 1 — Best Civilization for Every Troop Type</h3>
+    <pre id="m1">Subject: ACADEMY GUIDE: Best Civilization for Every Troop Type 🏛️⚔️
+
+Ruthless Guardians,
+
+Choosing the right Civilization gives your marches permanent combat buffs, faster healing, and stronger rallies. 🏛️🔥
+
+INFANTRY MAINS:
+Choose France for open-field KvK wars (+3% Troop Health for ALL marches and +20% Hospital Healing Speed).
+Choose Rome for extra +5% March Speed and +5% Infantry Defense, or Greece (+5% Infantry Health, +5% Rally Damage) for Infantry rallies. 🛡️⚔️
+
+CAVALRY MAINS:
+Choose Germany as the #1 all-around Cavalry pick (+5% Cavalry Attack, +5% Training Speed, +10% AP Recovery).
+Switch to Arabia (+5% Cavalry Attack, +5% Rally Damage) during KvK only if you lead Cavalry rallies. 🐎🔥
+
+ARCHER MAINS:
+Choose Ottoman Empire for skill-damage archers (+5% Archer Health, +5% Skill Damage, +5% March Speed).
+Choose Maya (+5% Archer Defense, +3% Normal Damage) for combo archers, or Egypt (+5% Archer Attack, +5% Rally Damage) for Archer rallies. 🏹👑
+
+EARLY GAME & FARMS:
+Use China (+5% Building Speed, +5% AP Recovery) until City Hall 25, and Japan (+5% Gathering Speed) or Spain (+20% Resource Production) on farm accounts.
+
+Pick the banner that matches your main troop type and lead Ruthless to victory! 💪🔥
+
+For Glory & Kingdom, ⚔️🔥
+ʀɢBnsusメʀᴛs | The Ruthless Royal Guardian 👑</pre>
+    <button class="copy-btn" onclick="copyText('m1', this)">Copy Mail</button>
+  </div>
+
+  <div class="card">
+    <h3>Lesson 2 — City-Hopping & Territory Edge Trick</h3>
+    <pre id="m2">Subject: TACTIC OF THE DAY: City-Hopping & Territory Border Trick 🧠⚔️
+
+Ruthless Guardians,
+
+Never walk your marches blindly across open enemy ground when you can city-hop through allied cities along the path. 🛡️⚔️
+
+Dispatch your march into a teammate's city, wait for your troop bar to stabilize, and launch into the next allied city to move faster and hide your march count from enemy scouts.
+
+When fighting on the open field, always hug the edge of Ruthless territory for free combat buffs and instant city retreats when enemy focus shifts onto you. 👑🚀
+
+For Glory & Kingdom, ⚔️🔥
+ʀɢBnsusメʀᴛs | The Ruthless Royal Guardian 👑</pre>
+    <button class="copy-btn" onclick="copyText('m2', this)">Copy Mail</button>
+  </div>
+
+  <div class="card">
+    <h3>Lesson 3 — Barbarian AoE Chaining (0 Extra AP)</h3>
+    <pre id="m3">Subject: TACTIC OF THE DAY: Double Rewards With Barbarian AoE Chaining 🧠🏹
+
+Ruthless Guardians,
+
+Never spend 40 Action Points per barbarian one by one when you can chain multiple barbarians for FREE using an AoE commander. 🏹⚔️
+
+Send a Peacekeeper with area damage (such as Æthelflæd, Sun Tzu, or Richard + Æthelflæd) to attack one barbarian, then slightly reposition your march so your AoE skill clips nearby barbarians.
+
+Every extra barbarian pulled into the fight dies for ZERO extra Action Points and drops full rewards. 👑🚀
+
+For Glory & Kingdom, ⚔️🔥
+ʀɢBnsusメʀᴛs | The Ruthless Royal Guardian 👑</pre>
+    <button class="copy-btn" onclick="copyText('m3', this)">Copy Mail</button>
+  </div>
+
+  <div class="card">
+    <h3>Lesson 4 — Open-Field Murderball & Focus-Fire Rule</h3>
+    <pre id="m4">Subject: TACTIC OF THE DAY: Master the Murderball & Focus-Fire Rule 🧠⚔️
+
+Ruthless Guardians,
+
+Never chase lone enemies away from the group or spread your marches thin across the map. 🛡️⚔️
+
+Keep all your marches stacked tightly inside the Ruthless murderball and focus-fire ONE marked target at a time so enemies melt in seconds.
+
+If an enemy switches focus onto your march, step two paces behind our front line so they immediately lose target lock. 👑🚀
+
+For Glory & Kingdom, ⚔️🔥
+ʀɢBnsusメʀᴛs | The Ruthless Royal Guardian 👑</pre>
+    <button class="copy-btn" onclick="copyText('m4', this)">Copy Mail</button>
+  </div>
+
+  <div class="card">
+    <h3>Lesson 5 — Safe Rally Swarming (Under 50% HP)</h3>
+    <pre id="m5">Subject: TACTIC OF THE DAY: Swarm Rallies Safely Without Burning Your Hospital 🧠🔥
+
+Ruthless Guardians,
+
+Never throw your open-field marches at a full-health enemy rally alone. ⚔️🔥
+
+Wait until our rally is trading blows and the enemy rally drops below 50% capacity (yellow or red health bar) before swarming in from all sides.
+
+Surrounding a weakened rally triggers maximum surround damage and crushes their troops with minimal wounded in your hospital. 👑🚀
+
+For Glory & Kingdom, ⚔️🔥
+ʀɢBnsusメʀᴛs | The Ruthless Royal Guardian 👑</pre>
+    <button class="copy-btn" onclick="copyText('m5', this)">Copy Mail</button>
+  </div>
+
+  <div class="card">
+    <h3>Lesson 6 — Double-Dipping Speedups (Helps + Title + Rune)</h3>
+    <pre id="m6">Subject: TACTIC OF THE DAY: Never Burn Speedups Blindly 🧠💎
+
+Ruthless Guardians,
+
+Never burn your building, research, or training speedups on quiet days when no event is active. 💎⚔️
+
+Always wait for 30/30 Alliance Helps, grab a Kingdom Title (Architect, Scientist, or Duke) plus a Rune, and push during overlapping events so every speedup earns double rewards. 👑🚀
+
+For Glory & Kingdom, ⚔️🔥
+ʀɢBnsusメʀᴛs | The Ruthless Royal Guardian 👑</pre>
+    <button class="copy-btn" onclick="copyText('m6', this)">Copy Mail</button>
+  </div>
+
+  <div class="card">
+    <h3>Lesson 7 — 2-Hour Batch Healing Trick</h3>
+    <pre id="m7">Subject: TACTIC OF THE DAY: Heal 100K+ Troops With ZERO Speedups 🧠🏥
+
+Ruthless Guardians,
+
+Never click "Heal All" on a massive 100,000+ hospital bill during war. 🏥⚔️
+
+Instead, heal in small batches of 1,500 to 2,500 troops (around 1.5 to 2 hours per batch) while teammates are online so Alliance Helps finish every batch instantly for FREE.
+
+Save your precious healing speedups for emergency rally pushes! 👑🚀
+
+For Glory & Kingdom, ⚔️🔥
+ʀɢBnsusメʀᴛs | The Ruthless Royal Guardian 👑</pre>
+    <button class="copy-btn" onclick="copyText('m7', this)">Copy Mail</button>
+  </div>
+
+  <div class="card">
+    <h3>Lesson 8 — VIP 10 / 12 / 14 Gem Spending Priority</h3>
+    <pre id="m8">Subject: TACTIC OF THE DAY: Push VIP 10, 12 & 14 During More Than Gems 🧠💎
+
+Ruthless Guardians,
+
